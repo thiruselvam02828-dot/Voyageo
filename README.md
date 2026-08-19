@@ -65,7 +65,7 @@ Voyageo/
 ### 🌐 Live Website
 
 **Live Server / Live Website:**
-PASTE-YOUR-LIVE-LINK-HERE
+https://thiruselvam02828-dot.github.io/Voyageo/
 
 > Replace the above text with your actual deployed website link.
 
